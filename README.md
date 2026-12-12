@@ -22,6 +22,7 @@ Older versions: [all releases](https://github.com/IlyaBSR/savor-releases/release
 2. Download the DMG for your Mac (above) and open it.
 3. Drag **Savor** into **Applications**.
 4. Open Savor from Applications.
+5. Pick a folder to work in: a repo, or wherever you usually open Claude Code. New conversations start there.
 
 Savor updates itself after that.
 
