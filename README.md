@@ -1,6 +1,8 @@
 # Savor for Mac
 
-Downloads of the Savor Mac app. Savor is a web app for Claude Code that runs on your own computer.
+Savor runs many Claude Code conversations at once on your own computer and shows which ones are waiting for you. Free, local, and it works from your phone too.
+
+Website: [savor-app.dev](https://savor-app.dev) · Support Savor: [Ko-fi](https://ko-fi.com/savorapp)
 
 ## Download
 
@@ -14,7 +16,14 @@ Older versions: [all releases](https://github.com/IlyaBSR/savor-releases/release
 - macOS 13 Ventura or later
 - The `claude` command-line tool, signed in
 
-The app updates itself once installed. Website: [savor-app.dev](https://savor-app.dev)
+## Install
+
+1. If you don't have Claude Code yet, install it and sign in: run `claude` once in Terminal.
+2. Download the DMG for your Mac (above) and open it.
+3. Drag **Savor** into **Applications**.
+4. Open Savor from Applications.
+
+Savor updates itself after that.
 
 ## Problems or ideas
 
