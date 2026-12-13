@@ -36,6 +36,10 @@ Savor is a window for running many of them at once. Each conversation is its own
 
 <p align="center"><img src="media/phone-list.png" width="300" alt="Savor's conversation list on a phone"></p>
 
+**Reach your home Mac from anywhere.** With [Tailscale](https://tailscale.com) on your Mac and phone, Savor opens on your phone over a private, encrypted connection, with no ports opened on your router. Claude, running on the Mac, can then work with things on your home network, like Home Assistant or a NAS.
+
+![How Savor reaches your home from your phone, over Tailscale](media/tailscale-architecture.svg)
+
 **Conversations that start others.** One conversation hands side tasks to child conversations, each on its own model, and they report back when they finish. A child can run on a local model through Ollama, which keeps working after you've hit your Claude usage limit.
 
 ![A conversation starting child conversations](media/demo-children.gif)
