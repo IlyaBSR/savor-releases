@@ -5,8 +5,10 @@
 <p align="center"><b>Run a dozen conversations. Know which one needs you.</b><br>
 A free Mac app that runs many Claude sessions side by side and puts the ones waiting on you at the top.</p>
 
-<p align="center"><a href="https://github.com/IlyaBSR/savor-releases/releases/latest/download/Savor-arm64.dmg">Download for Apple silicon</a> · <a href="https://github.com/IlyaBSR/savor-releases/releases/latest/download/Savor-x64.dmg">Intel</a> · <a href="https://savor-app.dev">savor-app.dev</a> · <a href="https://ko-fi.com/savorapp">Support on Ko-fi</a><br>
+<p align="center"><a href="https://github.com/IlyaBSR/savor-releases/releases/latest/download/Savor-arm64.dmg">Download for Apple silicon</a> · <a href="https://github.com/IlyaBSR/savor-releases/releases/latest/download/Savor-x64.dmg">Intel</a> · <a href="https://savor-app.dev">savor-app.dev</a><br>
 <sub>macOS 13 or later · needs Claude Code installed and signed in</sub></p>
+
+<p align="center"><a href="https://ko-fi.com/savorapp"><img src="https://img.shields.io/badge/Ko--fi-Support%20Savor-FF5E5B?logo=kofi&logoColor=white" alt="Support Savor on Ko-fi" height="28"></a></p>
 
 ![Savor: the conversation list beside a chat, files and a terminal](media/overview.png)
 
@@ -88,3 +90,9 @@ Savor updates itself after that. Older versions are on the [releases page](https
 ## Problems or ideas
 
 Open an [issue](https://github.com/IlyaBSR/savor-releases/issues).
+
+## Support Savor
+
+Savor is free and made by one person. If it saves you time, a tip on Ko-fi keeps it going.
+
+<p><a href="https://ko-fi.com/savorapp"><img src="https://img.shields.io/badge/Ko--fi-Support%20Savor-FF5E5B?logo=kofi&logoColor=white" alt="Support Savor on Ko-fi" height="28"></a></p>
