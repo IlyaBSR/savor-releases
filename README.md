@@ -91,6 +91,10 @@ Savor updates itself after that. Older versions are on the [releases page](https
 
 Open an [issue](https://github.com/IlyaBSR/savor-releases/issues).
 
+## License
+
+All rights reserved. Savor is free to download and use under its [terms of use](https://savor-app.dev/terms) and [privacy policy](https://savor-app.dev/privacy).
+
 ## Support Savor
 
 Savor is free and made by one person. If it saves you time, a tip on Ko-fi keeps it going.
