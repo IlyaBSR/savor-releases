@@ -40,6 +40,10 @@ Savor is a window for running many of them at once. Each conversation is its own
 
 ![How Savor reaches your home from your phone, over Tailscale](media/tailscale-architecture.svg)
 
+**Keep it private with a local model.** If [Ollama](https://ollama.com) is installed on your Mac, Savor finds it and lists its models next to Claude. Pick one, and the conversation runs on your Mac: no AI company sees your prompts, files or replies. (One exception: codebase search asks Claude Haiku to rank results while you have Claude usage left; turn codebase search off for a workspace to keep everything local.)
+
+![Private mode: your prompts stay on your Mac, with Ollama](media/private-mode-ollama.svg)
+
 **Conversations that start others.** One conversation hands side tasks to child conversations, each on its own model, and they report back when they finish. A child can run on a local model through Ollama, which keeps working after you've hit your Claude usage limit.
 
 ![A conversation starting child conversations](media/demo-children.gif)
